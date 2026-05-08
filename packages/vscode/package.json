@@ -1,0 +1,68 @@
+{
+  "name": "@contextbridge/vscode",
+  "version": "0.1.0",
+  "description": "VS Code extension for ContextBridge — visual context management dashboard",
+  "main": "dist/index.mjs",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "contextbridge.scan",
+        "title": "ContextBridge: Scan Project"
+      },
+      {
+        "command": "contextbridge.showDashboard",
+        "title": "ContextBridge: Show Dashboard"
+      },
+      {
+        "command": "contextbridge.showStatus",
+        "title": "ContextBridge: Show Status"
+      },
+      {
+        "command": "contextbridge.generatePrompt",
+        "title": "ContextBridge: Generate Prompt"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "contextbridge",
+          "title": "ContextBridge",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "contextbridge": [
+        {
+          "id": "contextbridge.dashboard",
+          "name": "Dashboard",
+          "type": "webview"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run --passWithNoTests",
+    "package": "vsce package"
+  },
+  "dependencies": {
+    "@contextbridge/core": "0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/vscode": "^1.95.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT"
+}

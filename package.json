@@ -1,0 +1,25 @@
+{
+  "name": "contextbridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Auto-generated project context for AI coding agents via MCP, VS Code, and CLI",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "typescript": "^5.7.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT"
+}

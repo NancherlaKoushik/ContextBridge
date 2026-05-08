@@ -1,0 +1,30 @@
+{
+  "name": "@contextbridge/cli",
+  "version": "0.1.0",
+  "description": "CLI tool for ContextBridge — manage project context for AI agents",
+  "main": "dist/index.mjs",
+  "bin": {
+    "contextbridge": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@contextbridge/core": "0.1.0",
+    "@contextbridge/mcp-server": "0.1.0",
+    "chalk": "^5.4.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.0.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT"
+}

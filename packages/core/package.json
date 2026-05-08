@@ -1,0 +1,27 @@
+{
+  "name": "@contextbridge/core",
+  "version": "0.1.0",
+  "description": "Core scanner engine — analyzes codebases and generates .context/ profiles",
+  "main": "dist/index.mjs",
+  "types": "dist/index.d.mts",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.0",
+    "fast-glob": "^3.3.0",
+    "glob": "^11.0.0",
+    "ignore": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT"
+}
